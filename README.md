@@ -37,23 +37,6 @@ const Saksham Garg = {
 
 <br/>
 
-## 🚀 Featured Projects
-
-### 🎬 AI-Based Movie Recommendation System
-
-An AI/ML-powered recommendation system that suggests movies based on user preferences.
-
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=sakshamgarg895&repo=AIBasedMovie-recom&theme=nord&border_color=7dd3fc" alt="AI-Based Movie Recommendation pin" />
-
-| Layer | Technology |
-|---|---|
-| Language | Java |
-| ML | scikit-learn / recommendation techniques |
-
-🔗 [Code]()
-
-<br/>
-
 ### 📰 AI Research Tool
 
 A news research assistant that retrieves and answers questions from source articles using a RAG pipeline.
